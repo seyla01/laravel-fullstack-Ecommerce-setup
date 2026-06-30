@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Load Playfair Display for headings — add this link in index.html too:
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"> */
+
+@layer components {
+  .btn-luxury {
+    @apply inline-block px-8 py-3 bg-gold text-white rounded-md text-sm font-medium
+           tracking-wide hover:bg-[#B8941F] transition-colors text-center;
+  }
+
+  .btn-outline-luxury {
+    @apply inline-block px-8 py-3 border border-white/30 text-white rounded-md text-sm
+           font-medium tracking-wide hover:border-gold hover:text-gold transition-colors text-center;
+  }
+
+  .luxury-card {
+    @apply rounded-lg border border-gray-100 shadow-sm hover:shadow-md transition-shadow;
+  }
+
+  .luxury-card-gold:hover {
+    @apply border-gold;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(90deg, #f4e4bc, #d4af37);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .sensory-overlay {
+    background-image: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.06), transparent 50%);
+  }
+}

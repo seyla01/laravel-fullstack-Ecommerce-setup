@@ -1,7 +1,9 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import { onMounted } from 'vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <div id="app" class="min-h-screen bg-surface-50">
+    <router-view />
+  </div>
 </template>
